@@ -16,6 +16,44 @@ body {
   font-family: "Poppins", sans-serif;
 }
 
+/* --- RESPONSIVE ADJUSTMENTS --- */
+
+/* Tablet & Mobile (Layar di bawah 768px) */
+@media (max-width: 768px) {
+  .tasbih-card {
+    width: 85%; /* Menggunakan persentase agar fleksibel */
+    max-width: 320px;
+    padding: 20px;
+  }
+}
+
+/* Mobile Kecil (Layar di bawah 480px) */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+    background-color: #ffffff; /* Memastikan background tetap putih */
+  }
+
+  .tasbih-card {
+    width: 100%; /* Memenuhi layar di HP kecil */
+    border-radius: 30px; /* Sedikit mengurangi sudut agar proporsional */
+    padding: 15px;
+  }
+
+  #counter {
+    font-size: 3rem; /* Memperkecil angka agar tidak tumpah */
+  }
+
+  .bismillah-text {
+    font-size: 1.2rem; /* Menyesuaikan teks Arab */
+  }
+
+  .btn-main {
+    width: 80px; /* Mengecilkan tombol utama agar pas di layar HP */
+    height: 80px;
+  }
+}
+
 .tasbih-card {
   width: 320px;
   background: linear-gradient(135deg, #2c003e 0%, #000000 100%);
