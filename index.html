@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tasbih - Purple Elegant</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Menggunakan font Orbitron untuk kesan digital -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!--container utama tasbih-->
+        <div class="tasbih-card">
+
+            <!-- Display Angka -->
+            <div class="display-section">
+                <p class="bismillah-text">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+                <h1 id="counter">0</h1>
+                <p class="dhikr-text">TASBIH DIGITAL</p>
+                <span class="sub-text">Klik tombol di bawah untuk mulai</span>
+            </div>
+
+            <!-- Pengaturan Target -->
+            <div class="target-section">
+                <button onclick="changeTarget(-1)">-</button>
+                <div class="target-display">Set Target: [ <span id="target-value">33</span> ]</div>
+                <button onclick="changeTarget(1)">+</button>
+            </div>
+
+            <!-- Tombol Utama -->
+            <div class="button-grid">
+                <button class="btn-secondary" onclick="decrement()">−</button>
+
+                <button class="btn-main" onclick="increment()">
+                    <span class="plus-icon">+</span>
+                    <small>Hitung</small>
+                </button>
+
+                <button class="btn-secondary" onclick="resetCounter()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M23 4v6h-6M1 20v-6h6" />
+                        <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
+                    </svg>
+                </button>
+            </div>
+            <!-- Tambahkan ini di dalam <div class="tasbih-card">, di atas display-section -->
+            <div class="dhikr-selector">
+                <select id="dhikr-choice" onchange="updateDhikr()">
+                    <option value="SUBHANALLAH">Subhanallah</option>
+                    <option value="ALHAMDULILLAH">Alhamdulillah</option>
+                    <option value="ALLAHUAKBAR">Allahuakbar</option>
+                    <option value="LA ILAHA ILLALLAH">La ilaha illallah</option>
+                    <option value="ASTAGFIRULLAH">Astagfirullah</option>
+                </select>
+            </div>
+
+            <!-- Tambahkan div pesan ini di dalam tasbih-card -->
+            <div id="internal-msg" class="internal-message">Target Tercapai!</div>
+
+            <div class="footer">
+                <footer>
+                    <p>&copy; 2026 Sahrul Arbiansyah. All rights reserved.</p>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
